@@ -1,0 +1,12 @@
+# Tasks
+
+- `[/]` Initialize Vite React project
+- `[ ]` Install dependencies (`@google/generative-ai`, `lucide-react`)
+- `[ ]` Setup premium CSS styling (glassmorphism, animations)
+- `[ ]` Implement Gemini AI Service (`src/services/ai.js`)
+- `[ ]` Build UI Components
+  - `[ ]` Start Screen (API Key Input)
+  - `[ ]` Question Screen
+  - `[ ]` Result Screen
+- `[ ]` Integrate logic in `App.jsx`
+- `[ ]` Test the application
